@@ -1,0 +1,157 @@
+.checklist {
+    --blue: #1351b4;
+    --green: #168821;
+    font-family: Rawline, Arial, sans-serif;
+    color: #333;
+    /* max-width: 1100px; */
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.checklist h1 {
+    font-size: 26px;
+    color: var(--blue);
+    margin: 0 0 8px;
+}
+
+.checklist-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.checklist-section {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.checklist-header {
+    padding: 16px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.checklist-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.checklist-heading h2 {
+    font-size: 16px;
+    color: var(--blue);
+    margin: 0;
+}
+
+.checklist-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 16px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.checklist-item+.checklist-item {
+    border-top: 1px solid #eee;
+}
+
+.checklist-item i {
+    flex: 0 0 20px;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.checklist-complete {
+    color: var(--green);
+}
+
+@media (max-width: 760px) {
+    .checklist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checklist {
+        padding: 12px;
+    }
+}
+
+.checklist {
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.checklist-property {
+    margin: 20px 0 28px;
+}
+
+.checklist-note {
+    font-size: 13px;
+    color: #555;
+}
+
+.checklist-property-section {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    padding: 16px;
+    background: #fff;
+}
+
+.checklist-property-section h2,
+.checklist-subtitle {
+    color: var(--blue);
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.checklist-property-fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 0;
+}
+
+.checklist-property-fields>div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.checklist-property-fields>div:last-child {
+    border-bottom: 0;
+}
+
+.checklist-property-fields dt {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.checklist-property-fields dd {
+    margin: 0;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    .checklist-property-fields>div {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}
+
+.checklist-empty {
+    flex: 0 0 20px;
+}

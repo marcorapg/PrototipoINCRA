@@ -39,6 +39,7 @@ import { Lvagerado } from './pages/obtencoes/documentos/lva/lvagerado/lvagerado'
 import { Laf } from './pages/obtencoes/documentos/laf/laf';
 import { Lafgerado } from './pages/obtencoes/documentos/laf/lafgerado/lafgerado';
 import { Lvaanexos } from './pages/obtencoes/documentos/lva/lvaanexos/lvaanexos';
+import { Checklist } from './pages/obtencoes/documentos/checklist/checklist';
 
 
 export const routes: Routes = [
@@ -87,5 +88,6 @@ export const routes: Routes = [
     { path: 'obtencoes/documentos/lva/lvagerado', component: Lvagerado },
     { path: 'obtencoes/documentos/lva/lvaanexos', component: Lvaanexos },
     { path: 'obtencoes/documentos/laf', component: Laf },
-    { path: 'obtencoes/documentos/laf/lafgerado', component: Lafgerado }
+    { path: 'obtencoes/documentos/laf/lafgerado', component: Lafgerado },
+    { path: 'obtencoes/documentos/checklist', component: Checklist }
 ];

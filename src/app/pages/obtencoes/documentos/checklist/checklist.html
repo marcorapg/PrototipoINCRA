@@ -1,0 +1,265 @@
+<app-breadcrumb [items]="[
+    { label: 'Página inicial', url: '/' },
+    { label: 'Obtenções', url: '/obtencoes/' },
+    { label: 'Documentos', url: '/obtencoes/documentos' },
+    { label: 'Relatório Revisor', url: '/obtencoes/documentos/laf' }
+  ]">
+</app-breadcrumb>
+
+<div class="checklist">
+    <h1>Relatório revisor</h1>
+    <header class="checklist-property">
+        <section class="checklist-property-section">
+            <h2>Modalidade de Obtenção</h2>
+            <dl class="checklist-property-fields">
+                <div>
+                    <dt>Modalidade de Obtenção</dt>
+                    <dd>Compra e venda</dd>
+                </div>
+            </dl>
+        </section>
+        <section class="checklist-property-section">
+            <h2>Dados do Imóvel</h2>
+            <dl class="checklist-property-fields">
+                <div>
+                    <dt>Código SNCR</dt>
+                    <dd>000.000.000.000-0</dd>
+                </div>
+                <div>
+                    <dt>Nome Imóvel</dt>
+                    <dd>Fazenda Horizonte Verde</dd>
+                </div>
+                <div>
+                    <dt>UF</dt>
+                    <dd>MG</dd>
+                </div>
+                <div>
+                    <dt>Município</dt>
+                    <dd>Unaí</dd>
+                </div>
+                <div>
+                    <dt>Matrícula(s)</dt>
+                    <dd>12.345 e 12.346</dd>
+                </div>
+                <div>
+                    <dt>Nome Proprietário</dt>
+                    <dd>João da Silva (fictício)</dd>
+                </div>
+                <div>
+                    <dt>CPF/CNPJ Proprietário</dt>
+                    <dd>000.000.000-00</dd>
+                </div>
+                <div>
+                    <dt>Processo SEI</dt>
+                    <dd>13201.232141/2026-01</dd>
+                </div>
+            </dl>
+        </section>
+    </header>
+    <h2 class="checklist-subtitle">Checklist do processo de obtenção</h2>
+    <div class="checklist-grid">
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>01. Abertura de Processo</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Processo
+                        SEI</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Oferta de venda pelo proprietário ou
+                        representante</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Edital de chamamento</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Anexos da proposta de venda</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>
+                        Cadastro outras partes envolvidas</span></li>
+                <li class="checklist-item"><span class="checklist-empty"
+                        aria-hidden="true"></span><span>Matrícula(s)</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>02. Instrução básica</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Espelho do
+                        Imóvel no SNCR</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Demonstrativo do Imóvel no SICAR</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Arquivo vetorial (shp)</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Mapa (impresso/pdf)</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Memorial descritivo (impresso/pdf
+                        editável)</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>03. Elaboração de laudos</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Ordem de Serviço</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>LVA</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>ECGR</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Ata do Grupo
+                        Técnico de Revisão do LVA</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>04. Consulta Sobreposição de Interesses Públicos</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Consulta Órgão Estadual de Terras</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Consulta Município</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Consulta Órgão de Meio Ambiente</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Consulta
+                        FUNAI</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Consulta IPHAN</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Consulta
+                        ICMBio</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Consulta
+                        SPU</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Consulta ANM</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Consulta Divisão Quilombola</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>05. Cadeia Dominial</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Certidões de
+                        cadeia dominial</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Extrato e parecer</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Parecer sobre a cadeia dominial</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>06. Negociação</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Conferência de procuração</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Contraproposta
+                        do INCRA</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Contraoferta do
+                        proprietário</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Termos de
+                        negociação sobre o preço</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Acordo de
+                        compra e venda</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Ata de Audiência no Cons. Desenvolvimento
+                        Rural Sustentável est. ou mun., ou audiência pública ou judicial (se não teve edital)</span>
+                </li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>07. Revisões e Deliberações</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Parecer Técnico
+                        Conclusivo</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Parecer Jurídico Conclusivo</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Voto da chefia da obtenção para o CDR</span>
+                </li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Resolução CDR/
+                        Portaria de aquisição do imóvel</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Relatório
+                        Revisor</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Voto da
+                        diretoria para o CD</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Resolução do CD</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Publicação
+                        Portaria no D.O.U.</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>08. Atos para pagamento</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Despacho decisório para Emissão de
+                        empenho</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Empenho dos recursos</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Ofício solicitação de emissão TDAs</span>
+                </li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Demonstrativo de lançamento TDAs</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>09. Atos para escrituração</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Minuta de escritura de compra e venda</span>
+                </li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Escritura de compra e venda</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Registro do imóvel no CRI</span></li>
+                <li class="checklist-item"><span class="checklist-empty" aria-hidden="true"></span><span>Pagamento
+                        financeiro ou desbloqueio de TDAs</span></li>
+            </ul>
+        </section>
+        <section class="checklist-section">
+            <header class="checklist-header">
+                <div class="checklist-heading">
+                    <h2>10. Destinação do Imóvel</h2>
+                </div>
+            </header>
+            <ul class="checklist-items">
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Portaria de Criação de assentamento publicada
+                        no D.O.U.</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Registro na Matrícula</span></li>
+                <li class="checklist-item"><i class="fas fa-check-square checklist-complete" role="img"
+                        aria-label="Concluído" title="Concluído"></i><span>Registro SPUNet</span></li>
+            </ul>
+        </section>
+    </div>
+</div>
