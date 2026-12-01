@@ -5,7 +5,7 @@ import { Breadcrumb } from '../../componentes/breadcrumb/breadcrumb';
 
 @Component({
   selector: 'app-obtencoes',
-  imports: [BrCard, RouterLink, Breadcrumb],
+  imports: [Breadcrumb],
   templateUrl: './obtencoes.html',
   styleUrl: './obtencoes.css',
 })

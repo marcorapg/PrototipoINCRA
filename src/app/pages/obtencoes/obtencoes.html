@@ -6,25 +6,154 @@
 
 <h3>Obtenções</h3>
 
-<div class="app-card-grid">
 
-    <!-- Relatórios -->
-    <br-card class="app-feature-card">
+<div class="services-page">
 
-        <div class="app-feature-icon notificacoes">
-            <i class="fas fa-chart-bar"></i>
+    <div class="services-search">
+        <input type="text" placeholder="O que você procura?">
+        <button type="button" aria-label="Pesquisar">
+            <i class="fas fa-search"></i>
+        </button>
+    </div>
+
+    <h1 class="services-title">Serviços para você</h1>
+
+    <div class="services-divider">
+        <span><i class="fas fa-star"></i> DESTAQUE</span>
+    </div>
+
+    <div class="services-grid">
+
+        <!-- Obtenção de Imóveis -->
+        <a class="service-card" href="https://elton-braga.github.io/SISOT/#/lista">
+
+            <div class="service-card-header">
+                <div class="service-icon icon-blue">
+                    <i class="fas fa-mountain"></i>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </div>
+
+            <div class="service-card-content">
+                <h2>Obtenção de Imóveis</h2>
+                <p>Consulte e gerencie processos de obtenção de imóveis rurais.</p>
+            </div>
+
+        </a>
+
+        <!-- Grupo de Imóveis -->
+        <a class="service-card" href="https://elton-braga.github.io/SISOT/#/CadastrarGrupo">
+
+            <div class="service-card-header">
+                <div class="service-icon icon-green">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </div>
+
+            <div class="service-card-content">
+                <h2>Grupo de Imóveis</h2>
+                <p>Cadastre e gerencie agrupamentos de imóveis rurais.</p>
+            </div>
+
+        </a>
+
+        <!-- Pesquisa de Mercado -->
+        <a class="service-card" href="https://elton-braga.github.io/SISOT/#/mercado-terras">
+
+            <div class="service-card-header">
+                <div class="service-icon icon-orange">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </div>
+
+            <div class="service-card-content">
+                <h2>Pesquisa de Mercado</h2>
+                <p>Consulte pesquisas de mercado e informações sobre valores de terras.</p>
+            </div>
+
+        </a>
+
+        <!-- Oferta de Imóvel -->
+        <a class="service-card" href="https://marcorapg.github.io/PrototipoINCRA/obtencoes/ofertaimovel">
+
+            <div class="service-card-header">
+                <div class="service-icon icon-purple">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <i class="fas fa-arrow-right service-arrow"></i>
+            </div>
+
+            <div class="service-card-content">
+                <h2>Oferta de Imóvel</h2>
+                <p>Cadastre e acompanhe ofertas de imóveis rurais para obtenção.</p>
+            </div>
+
+        </a>
+
+        <!-- Relatórios Financeiros -->
+        <div class="service-card">
+
+            <div class="service-card-header">
+                <div class="service-icon icon-red">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                </div>
+            </div>
+
+            <div class="service-card-content">
+                <h2>Relatórios Financeiros</h2>
+                <p>Consulte informações financeiras e orçamentárias dos processos de obtenção.</p>
+            </div>
+
+            <div class="service-links">
+
+                <a
+                    href="https://marcorapg.github.io/PrototipoINCRA/obtencoes/relatoriosobtencoes/relatoriofluxoorcamento">
+                    <span>Fluxo de Orçamento</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="https://marcorapg.github.io/PrototipoINCRA/obtencoes/relatoriosobtencoes/relatorioempenho">
+                    <span>Comprometimento Orçamentário</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
         </div>
 
-        <h4>Central de Relatórios</h4>
+        <!-- Gestão Operacional -->
+        <div class="service-card">
 
-        <p>
-            Relatórios do módulo de Obtenções.
-        </p>
+            <div class="service-card-header">
+                <div class="service-icon icon-teal">
+                    <i class="fas fa-tasks"></i>
+                </div>
+            </div>
 
-        <button class="br-button primary small" type="button" [routerLink]="['/obtencoes/relatoriosobtencoes']">
-            Acessar
-        </button>
+            <div class="service-card-content">
+                <h2>Gestão Operacional</h2>
+                <p>Gerencie atividades e acompanhe os processos de obtenção de imóveis.</p>
+            </div>
 
-    </br-card>
+            <div class="service-links">
+
+                <a
+                    href="https://marcorapg.github.io/PrototipoINCRA/obtencoes/controleprocessos/gestaocontroleprocessos">
+                    <span>Gestão de Processos</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="https://marcorapg.github.io/PrototipoINCRA/obtencoes/controleprocessos/meusprocessos">
+                    <span>Meus Processos</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </div>
