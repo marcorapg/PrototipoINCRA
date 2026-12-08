@@ -81,7 +81,7 @@ export class Gestaocontroleprocessos {
       superintendencia: 'SR(06)MG',
       nomeImovel: 'Fazenda Serra Azul',
       processo: '12354.258913/2026-08',
-      faseProcesso: 'Ato para pagamento',
+      faseProcesso: 'Atos para empenho',
       natureza: 'Pendente',
       atribuicao: '',
       prazo: '28/08/2026'
@@ -90,7 +90,7 @@ export class Gestaocontroleprocessos {
       superintendencia: 'SR(06)MG',
       nomeImovel: 'Fazenda Recanto das Águas',
       processo: '12354.147625/2026-09',
-      faseProcesso: 'Atos para escrituração',
+      faseProcesso: 'Atos de registro e pagamento',
       natureza: 'Pendente',
       atribuicao: '',
       prazo: '02/09/2026'
